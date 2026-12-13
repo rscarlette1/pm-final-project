@@ -18,5 +18,5 @@
 ## Cold-read your own hook
 - **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes, risking the loss of the largest enterprise customer and preventing future growth is a high stakes threat.
 - **Is the moment of misery a systemic problem or just an edge case?:** It is a systemic problem since usage is down across the board and not just for a single user or group.
-- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** The value proposition aims to remove the obstacle identified however, it is generic is what features it aims to solve. More information will be needed to more specifically address core issues.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** The value proposition aims specifically to remove the obstacle identified however, it is generic in what features it aims to solve. More information will be needed to more specifically address core issues.
 
